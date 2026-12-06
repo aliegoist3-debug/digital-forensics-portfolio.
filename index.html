@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ali Osama's Digital Forensics portfolio — evidence handling, disk forensics, incident investigation and media sanitization.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Ali Osama | Digital Forensics Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Ali Osama home"><span class="brand-mark">AO</span><span>ALI OSAMA<span class="brand-sub">DIGITAL FORENSICS</span></span></a>
+    <nav>
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> DIGITAL FORENSICS PORTFOLIO</p>
+        <h1>Finding the facts<br>inside <span>digital evidence.</span></h1>
+        <p class="hero-lead">I’m Ali Osama, a cybersecurity learner focused on digital forensics, evidence integrity, forensic investigation, and clear technical reporting.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore my work <span>↘</span></a><a class="button secondary" href="mailto:your.email@example.com">Get in touch</a></div>
+        <div class="hero-meta"><span><i></i> DIGITAL FORENSICS</span><span>PORTFOLIO / 2026</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Digital evidence analysis illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core-card">
+          <div class="core-top"><span>CASE_FILE_004</span><span class="status">ANALYSIS</span></div>
+          <div class="fingerprint"><div class="fp-ring r1"></div><div class="fp-ring r2"></div><div class="fp-ring r3"></div><div class="fp-ring r4"></div><div class="fp-center">⌁</div></div>
+          <div class="hash-line"><span>SHA-256</span><b>INTEGRITY VERIFIED*</b></div>
+          <div class="scan-line"></div>
+        </div>
+        <div class="float-tag tag-a"><span class="tag-icon">⌗</span><span>Evidence<br><b>Preservation</b></span></div>
+        <div class="float-tag tag-b"><span class="tag-icon">◈</span><span>Forensic<br><b>Analysis</b></span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Focus areas"><div> <span>01</span> EVIDENCE INTEGRITY</div><b>✳</b><div><span>02</span> DISK FORENSICS</div><b>✳</b><div><span>03</span> INCIDENT ANALYSIS</div><b>✳</b><div><span>04</span> MEDIA SANITIZATION</div></section>
+
+    <section class="section about-section" id="about">
+      <div class="section-kicker">01 / PROFILE</div>
+      <div class="about-content">
+        <div><h2>Curiosity meets<br><em>methodical investigation.</em></h2></div>
+        <div class="about-text"><p>I’m developing practical skills in the digital forensics lifecycle: identifying potential evidence, preserving its integrity, examining forensic images and artifacts, interpreting findings, and documenting limitations.</p><p>My current portfolio brings together four academic activities covering the NICE workforce framework, disk and file-system forensics, a public incident investigation, and storage-media sanitization based on NIST SP 800-88.</p><div class="principles"><span>Integrity first</span><span>Document every step</span><span>Evidence-led conclusions</span></div></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-kicker">02 / SELECTED WORK</div>
+      <div class="section-heading"><h2>Projects &amp; investigations<span>.</span></h2><p>Four academic activities demonstrating research, forensic workflow design, analysis and technical documentation.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-wide">
+          <div class="project-art art-one"><div class="art-label">WORKFORCE / NICE</div><div class="role-stack"><span>PD-WRL-002</span><span>IN-WRL-002</span><span>IN-WRL-001</span><span>PD-WRL-003</span></div><div class="art-bottom">KNOWLEDGE · SKILLS · TASKS</div></div>
+          <div class="project-info"><div class="project-number">PROJECT 01 <span>WORKFORCE ANALYSIS</span></div><h3>Digital Forensics Workforce Analysis</h3><p>Mapped digital-forensics responsibilities to NICE work roles, including Digital Forensics, Digital Evidence Analysis, Cybercrime Investigation and Incident Response. Examined Knowledge, Skills and Tasks (KSTs) and entry-level competency gaps.</p><div class="tags"><span>NIST NICE</span><span>KST MAPPING</span><span>SKILL GAP ANALYSIS</span></div><a class="report-link" href="reports/Activity%201%20%E2%80%93%20NICE%20Workforce%20Analysis.pdf" target="_blank" rel="noopener">View report <b>↗</b></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-two"><div class="art-label">DISK IMAGE / EXT4</div><div class="terminal"><p>$ sha256sum evidence.dd</p><p class="terminal-green">9387fc445847895b...</p><p>$ fls -r working.dd</p><p class="terminal-blue">r/r * deleted_file.txt</p><p>$ mactime -b body.txt -d</p><span class="cursor"></span></div><div class="art-bottom">HASH · EXAMINE · RECOVER</div></div>
+          <div class="project-info"><div class="project-number">PROJECT 02 <span>LAB INSTRUCTION</span></div><h3>Disk &amp; File System Forensics</h3><p>Designed a controlled lab around a synthetic ext4 removable-media image. The workflow covers SHA-256 verification, working-copy examination, deleted-file enumeration, recovery and timeline creation.</p><div class="tags"><span>SHA-256</span><span>DEBUGFS</span><span>THE SLEUTH KIT</span><span>AUTOPSY</span></div><a class="report-link" href="reports/Activity%202%20%E2%80%93%20Disk%20and%20File%20System%20Forensics.pdf" target="_blank" rel="noopener">View report <b>↗</b></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-three"><div class="art-label">INCIDENT / CASE REVIEW</div><div class="incident-screen"><div class="screen-top"><span>PUBLIC INCIDENT</span><span>GIZA / EGYPT</span></div><div class="screen-content"><div class="screen-symbol">▧</div><b>ADVERTISING<br>DISPLAY INCIDENT</b><small>29 OCT 2026 · OPEN-SOURCE REVIEW</small></div></div><div class="art-bottom">SOURCES · TIMELINE · HYPOTHESES</div></div>
+          <div class="project-info"><div class="project-number">PROJECT 03 <span>INCIDENT INVESTIGATION</span></div><h3>Digital Advertising Incident Investigation</h3><p>Reviewed public reporting about the advertising-display incident, evaluated source reliability, identified potential evidence locations, and developed an acquisition plan, timeline and competing technical hypotheses.</p><div class="tags"><span>OSINT</span><span>CHAIN OF CUSTODY</span><span>HYPOTHESIS TESTING</span></div><a class="report-link" href="reports/Activity%203%20%E2%80%93%20Advertising%20Incident%20Investigation.pdf" target="_blank" rel="noopener">View report <b>↗</b></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-four"><div class="art-label">NIST SP 800-88 REV. 2</div><div class="sanitize-flow"><div>CLEAR</div><i>→</i><div>PURGE</div><i>→</i><div>DESTROY</div></div><div class="data-blocks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="art-bottom">SELECT · SANITIZE · VERIFY</div></div>
+          <div class="project-info"><div class="project-number">PROJECT 04 <span>STORAGE SECURITY</span></div><h3>Storage Media Sanitization</h3><p>Compared Clear, Purge and Destroy under NIST SP 800-88 Rev. 2, considered HDD, SSD and USB flash characteristics, and documented a bounded file-based Clear reference exercise with verification considerations.</p><div class="tags"><span>NIST SP 800-88</span><span>HDD / SSD / USB</span><span>VERIFICATION</span></div><a class="report-link" href="reports/Activity%204%20%E2%80%93%20NIST%20Media%20Sanitization.pdf" target="_blank" rel="noopener">View report <b>↗</b></a></div>
+        </article>
+      </div>
+      <p class="disclaimer"><b>Project scope:</b> These entries describe academic reports and lab designs. The disk-forensics activity uses a synthetic training image; the incident investigation is based on public sources and does not claim access to original system logs; the sanitization reference exercise used a file-based test image, not a physical storage device. Practical evidence and personal screenshots should be added where required.</p>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-kicker">03 / TECHNICAL FOCUS</div>
+      <div class="section-heading"><h2>Tools, methods &amp; concepts<span>.</span></h2><p>Areas covered by the projects and current learning activities.</p></div>
+      <div class="skills-layout">
+        <div class="skill-group"><div class="skill-icon">⌕</div><h3>Forensic examination</h3><p>Disk imaging concepts, file-system analysis, deleted-file recovery, metadata and timeline analysis.</p><div class="skill-list"><span>Autopsy</span><span>The Sleuth Kit</span><span>debugfs</span><span>SHA-256</span></div></div>
+        <div class="skill-group"><div class="skill-icon">⛓</div><h3>Evidence handling</h3><p>Evidence identification, preservation, integrity verification, chain of custody and reporting.</p><div class="skill-list"><span>Evidence preservation</span><span>Hash verification</span><span>Documentation</span></div></div>
+        <div class="skill-group"><div class="skill-icon">⌁</div><h3>Investigation &amp; research</h3><p>Source evaluation, incident timelines, evidence-source mapping and hypothesis-based analysis.</p><div class="skill-list"><span>OSINT research</span><span>Incident analysis</span><span>NICE Framework</span></div></div>
+        <div class="skill-group"><div class="skill-icon">▤</div><h3>Media sanitization</h3><p>Sanitization-method selection, storage-media considerations, verification and record keeping.</p><div class="skill-list"><span>NIST SP 800-88</span><span>Clear / Purge / Destroy</span><span>HDD / SSD / USB</span></div></div>
+      </div>
+    </section>
+
+    <section class="quote-band"><p>“A forensic conclusion is only as strong as the evidence, the method, and the documentation behind it.”</p><span>— INVESTIGATION PRINCIPLE</span></section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-kicker">04 / CONTACT</div>
+      <div class="contact-panel"><div><p class="eyebrow">LET’S CONNECT</p><h2>Interested in digital evidence<br>and investigation?</h2><p class="contact-note">I’m open to learning opportunities, collaboration and entry-level cybersecurity discussions.</p></div><div class="contact-actions"><a class="button primary" href="mailto:your.email@example.com">Email me ↗</a><a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn profile ↗</a><span class="small-note">Replace the sample email and LinkedIn link with your real contact details.</span></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">AO</span><span>ALI OSAMA<span class="brand-sub">DIGITAL FORENSICS</span></span></a><span>© 2026 ALI OSAMA · BUILT FOR EVIDENCE-LED LEARNING</span><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>
